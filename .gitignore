@@ -3,3 +3,33 @@
 
 # don't include inputs
 *.txt
+
+# haskell
+# Build & Package Managers (Cabal & Stack)
+dist
+dist-*
+cabal-dev
+.hsenv
+.cabal-sandbox/
+cabal.sandbox.config
+.stack-work/
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*
+
+# Compiled & Interface Files
+*.o
+*.hi
+*.hie
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+
+# Profiling, Coverage & Logs
+.hpc
+*.prof
+*.aux
+*.hp
+*.eventlog
+.HTF/
